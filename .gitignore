@@ -73,6 +73,9 @@ tmp/
 # Cache directory
 cache/
 
+# Private attendance reports, identity mappings, and run audits
+state/attendance_sync.nosync/
+
 # Test data files
 test_data.csv
 上传失败数据.csv

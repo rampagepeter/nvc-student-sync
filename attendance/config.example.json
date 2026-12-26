@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "activity_type": "主课",
+  "state_dir": "state/attendance_sync.nosync",
+  "network": {
+    "mode": "system"
+  },
+  "thresholds": {
+    "min_participants": 10,
+    "min_student_attendees": 5
+  },
+  "tmeet": {
+    "binary": "/absolute/path/to/tmeet",
+    "meeting_code": "123456789",
+    "subject_contains": "课程主题关键词",
+    "config_dir": "/absolute/private/path/to/tmeet/profile/config",
+    "data_dir": "/absolute/private/path/to/tmeet/profile/data"
+  },
+  "feishu": {
+    "binary": "/absolute/path/to/lark-cli",
+    "base_token": "base_token_here",
+    "table_id": "table_id_here",
+    "identity": "user",
+    "fields": {
+      "user_id": "用户ID",
+      "date": "日期",
+      "attended": "是否参加",
+      "activity": "活动形式",
+      "name": "姓名",
+      "phone": "手机号"
+    }
+  },
+  "entities": [
+    {
+      "key": "student:example-user-id",
+      "kind": "student",
+      "user_id": "example-user-id",
+      "name": "示例学员",
+      "aliases": ["示例学员", "Example Student"],
+      "open_ids": []
+    },
+    {
+      "key": "excluded:example-staff",
+      "kind": "excluded",
+      "name": "示例工作人员",
+      "aliases": ["示例工作人员"],
+      "open_ids": []
+    }
+  ]
+}
